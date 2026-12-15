@@ -3,12 +3,12 @@ module example
 go 1.23.2
 
 require (
-	github.com/arangodb/go-driver/v2 v2.1.2
-	github.com/casbin/casbin/v2 v2.103.0
-	github.com/denisbytes/arango-adapter v0.0.0
+	github.com/DenisBytes/arango-adapter v0.0.0
+	github.com/casbin/casbin/v2 v2.123.0
 )
 
 require (
+	github.com/arangodb/go-driver/v2 v2.1.2 // indirect
 	github.com/arangodb/go-velocypack v0.0.0-20200318135517-5af53c29c67e // indirect
 	github.com/bmatcuk/doublestar/v4 v4.6.1 // indirect
 	github.com/casbin/govaluate v1.3.0 // indirect
@@ -24,4 +24,4 @@ require (
 	golang.org/x/text v0.20.0 // indirect
 )
 
-replace github.com/denisbytes/arango-adapter => ../..
+replace github.com/DenisBytes/arango-adapter => ../..

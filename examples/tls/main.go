@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"log"
 
+	arangoadapter "github.com/DenisBytes/arango-adapter"
 	"github.com/casbin/casbin/v2"
 	"github.com/casbin/casbin/v2/model"
-	arangoadapter "github.com/denisbytes/arango-adapter"
 )
 
 func main() {

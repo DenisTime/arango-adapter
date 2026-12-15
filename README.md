@@ -19,7 +19,7 @@ ArangoDB is a multi-model database that excels at storing graph data, documents,
 ## Installation
 
 ```bash
-go get github.com/denisbytes/arango-adapter
+go get github.com/DenisBytes/arango-adapter
 ```
 
 ## Quick Start
@@ -30,7 +30,7 @@ package main
 import (
     "log"
 
-    arangoadapter "github.com/denisbytes/arango-adapter"
+    arangoadapter "github.com/DenisBytes/arango-adapter"
     "github.com/casbin/casbin/v2"
 )
 
